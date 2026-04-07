@@ -64,3 +64,76 @@ footer {
     color: #aaa;
     font-size: 0.875rem;
 }
+
+/* ── Formulaire de contact (ajouté par Théo) ── */
+
+.contact-section {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+.contact-section h1 {
+    margin-bottom: 0.5rem;
+}
+
+.contact-section > p {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0969da;
+    box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.2);
+}
+
+.btn-submit {
+    padding: 0.625rem 1.25rem;
+    background: #2da44e;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    align-self: flex-start;
+}
+
+.btn-submit:hover {
+    background: #2c974b;
+}
+
+.form-notice {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: #888;
+}
